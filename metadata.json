@@ -1,0 +1,6 @@
+{
+  "name": "Mail Manager",
+  "description": "برنامه‌ای کاربردی برای مدیریت و دسته‌بندی جیمیل‌های مستر و زیرمجموعه در پوشه‌های مختلف",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
